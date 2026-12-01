@@ -103,9 +103,9 @@ nlldesign.github.io/
 
 ---
 
-## 4. Inventário Completo dos 38 Projetos
+## 4. Inventário Completo dos 41 Projetos
 
-### 4.1 Estudos de Caso — Product Design & UX (5)
+### 4.1 Estudos de Caso — Product Design, Branding & UX (8)
 | # | ID | Projeto (PT) | Período | Categoria |
 | :-: | :--- | :--- | :--- | :--- |
 | 01 | `plano-saude` | Alteração no fluxo de simulação de planos de saúde | 2021 – 2023 | CRO & UX |
@@ -113,6 +113,9 @@ nlldesign.github.io/
 | 03 | `cbanco` | CBanco — Arquitetura & Guia Visual Bancário | 2024 | Fintech App |
 | 04 | `intern` | Intern — Plataforma de Gestão de Times & EX | 2024 | Enterprise UX |
 | 05 | `social-media` | Peças digitais para redes sociais (54 peças) | 2021 – 2023 | Social Media & Marca |
+| 06 | `neogrid-edtech` | Neogrid — Design Instrucional & Ecossistema LMS | 2023 – 2024 | Design Instrucional & LMS |
+| 07 | `clube-vip-ingressos` | Clube VIP de Ingressos — Identidade Visual & Plataforma Web | 2024 | Branding & Plataforma Web |
+| 08 | `mandala-producoes` | Produtora Mandala & PipoLand — Rebranding, Campanhas & PDV | 2024 – 2025 | Rebranding & Campanhas |
 
 ### 4.2 AI Lab — Aplicações Web Publicadas (9)
 | # | ID | Aplicação | Status | Período |

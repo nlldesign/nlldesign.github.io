@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clube VIP de Ingressos — O Seu Clube de Vantagens</title>
+  <meta name="description" content="Descubra um mundo exclusivo de vantagens com o Clube VIP de Ingressos: até 50% de desconto em shows, stand-up e teatro, assentos preferenciais, filas exclusivas e sorteios." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --vip-black: #0F0F0F;
+      --vip-dark: #16161A;
+      --vip-white: #FFFFFF;
+      --vip-blue: #00A3F0;
+      --vip-cyan: #A2FFF0;
+      --vip-red: #E4362A;
+      --vip-green: #22D376;
+      --vip-yellow: #FFC300;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--vip-black);
+      color: var(--vip-white);
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Montserrat', system-ui, sans-serif;
+    }
+    .hero-stage {
+      background:
+        radial-gradient(ellipse 65% 55% at 50% 18%, rgba(228, 54, 42, 0.42), transparent 65%),
+        radial-gradient(ellipse 50% 45% at 15% 45%, rgba(0, 163, 240, 0.32), transparent 62%),
+        radial-gradient(ellipse 45% 40% at 85% 30%, rgba(255, 195, 0, 0.22), transparent 60%),
+        linear-gradient(180deg, #111218 0%, #0F0F0F 100%);
+    }
+    .vip-title-gradient {
+      background: linear-gradient(90deg, #FFFFFF 0%, #A2FFF0 45%, #00A3F0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .ticket-badge {
+      border: 1.5px dashed rgba(0, 163, 240, 0.85);
+      box-shadow: 0 0 0 3px #0F0F0F, 0 0 0 4.5px rgba(0, 163, 240, 0.5);
+    }
+    .event-card {
+      transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.24s ease;
+    }
+    .event-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(15, 15, 15, 0.14);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#00A3F0] selection:text-[#0F0F0F]">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-[#0F0F0F]/92 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="inline-flex items-center gap-3 group" aria-label="Clube VIP de Ingressos">
+        <div class="ticket-badge rounded-lg px-3.5 py-1.5 bg-[#0F0F0F] text-center leading-none">
+          <div class="font-display font-black text-sm sm:text-base tracking-tight text-white group-hover:text-[#A2FFF0] transition-colors">CLUBE VIP</div>
+          <div class="font-display font-bold text-[8.5px] tracking-[0.22em] text-[#00A3F0] mt-0.5">DE INGRESSOS</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-white/80">
+        <a href="#agenda" class="hover:text-[#A2FFF0] transition-colors">Agenda</a>
+        <a href="#vantagens" class="hover:text-[#A2FFF0] transition-colors">Por que ser VIP</a>
+        <a href="#planos" class="hover:text-[#A2FFF0] transition-colors">Planos VIP</a>
+        <a href="#contato" class="hover:text-[#A2FFF0] transition-colors">Contato</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button onclick="openModal('login')" class="hidden sm:inline-flex px-4 py-2 rounded-lg text-sm font-semibold text-white/85 hover:text-white hover:bg-white/10 transition-colors cursor-pointer">
+          Login
+        </button>
+        <a href="#planos" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-lg bg-[#FFC300] hover:bg-[#ffcf33] text-[#0F0F0F] font-display font-extrabold text-xs sm:text-sm uppercase tracking-wide shadow-lg shadow-[#FFC300]/20 transition-all active:scale-95">
+          Seja VIP
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO STAGE -->
+  <section class="hero-stage relative overflow-hidden border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-16 sm:pt-20 sm:pb-24">
+      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-[#A2FFF0] mb-5">
+          <span class="w-2 h-2 rounded-full bg-[#22D376] animate-pulse"></span>
+          Shows, Stand-up e Teatro com Benefícios Exclusivos
+        </span>
+        <h1 class="font-display font-black text-4xl sm:text-6xl tracking-tight leading-[1.06] uppercase mb-4">
+          <span class="vip-title-gradient">O Seu Clube de Vantagens</span>
+        </h1>
+        <p class="font-display font-bold text-sm sm:text-base tracking-[0.26em] uppercase text-white/80">
+          CLUBE VIP DE INGRESSOS
+        </p>
+      </div>
+
+      <!-- Bloco "Por que ser VIP?" fiel ao Manual de Identidade Visual -->
+      <div id="vantagens" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-[#16161A]/85 border border-white/10 rounded-3xl p-6 sm:p-10 backdrop-blur-md">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-block px-4 py-1.5 rounded-md bg-[#00A3F0] text-[#0F0F0F] font-display font-extrabold text-sm sm:text-base">
+            Por que ser VIP?
+          </div>
+          <p class="text-base sm:text-lg text-white/90 leading-relaxed">
+            Descubra um mundo exclusivo de vantagens e benefícios especiais com o <strong class="text-white">Clube VIP de Ingressos</strong>. Criado para quem valoriza experiências únicas, o Clube oferece <strong class="text-[#A2FFF0] underline decoration-[#00A3F0] underline-offset-4">até 50% de desconto em ingressos, acesso a assentos preferenciais, filas exclusivas</strong> e sorteios de brindes autografados pelos artistas.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div class="rounded-xl bg-white/5 border border-white/10 p-3.5">
+              <div class="font-display font-black text-2xl text-[#22D376]">50%</div>
+              <div class="text-xs text-white/70 mt-0.5">de desconto VIP</div>
+            </div>
+            <div class="rounded-xl bg-white/5 border border-white/10 p-3.5">
+              <div class="font-display font-black text-2xl text-[#00A3F0]">VIP</div>
+              <div class="text-xs text-white/70 mt-0.5">Assentos preferenciais</div>
+            </div>
+            <div class="rounded-xl bg-white/5 border border-white/10 p-3.5">
+              <div class="font-display font-black text-2xl text-[#FFC300]">0 fila</div>
+              <div class="text-xs text-white/70 mt-0.5">Entrada prioritária</div>
+            </div>
+            <div class="rounded-xl bg-white/5 border border-white/10 p-3.5">
+              <div class="font-display font-black text-2xl text-[#E4362A]">Brindes</div>
+              <div class="text-xs text-white/70 mt-0.5">Sorteios autografados</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ilustração Vetorial do Palco (Fiel ao Mockup p.9) -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl bg-[#0B0D14] border border-[#00A3F0]/35 p-5 overflow-hidden">
+            <svg viewBox="0 0 420 250" class="w-full h-auto" role="img" aria-label="Palco de eventos do Clube VIP de Ingressos">
+              <defs>
+                <linearGradient id="beam1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#00A3F0" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#00A3F0" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="beam2" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#A2FFF0" stop-opacity="0.45"/>
+                  <stop offset="100%" stop-color="#A2FFF0" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <rect x="24" y="20" width="372" height="18" fill="none" stroke="#94A3B8" stroke-width="2.5"/>
+              <path d="M24 20 L48 38 L72 20 L96 38 L120 20 L144 38 L168 20 L192 38 L216 20 L240 38 L264 20 L288 38 L312 20 L336 38 L360 20 L384 38 L396 20" fill="none" stroke="#64748B" stroke-width="1.5"/>
+              <rect x="24" y="38" width="16" height="182" fill="none" stroke="#64748B" stroke-width="2"/>
+              <rect x="380" y="38" width="16" height="182" fill="none" stroke="#64748B" stroke-width="2"/>
+              <circle cx="115" cy="40" r="6" fill="#FFC300"/>
+              <circle cx="210" cy="40" r="6" fill="#A2FFF0"/>
+              <circle cx="305" cy="40" r="6" fill="#00A3F0"/>
+              <polygon points="115,44 45,215 175,215" fill="url(#beam1)"/>
+              <polygon points="210,44 135,215 285,215" fill="url(#beam2)"/>
+              <polygon points="305,44 245,215 375,215" fill="url(#beam1)"/>
+              <rect x="40" y="208" width="340" height="16" rx="4" fill="#1E293B" stroke="#00A3F0" stroke-width="1.5"/>
+              <circle cx="210" cy="128" r="13" fill="#00A3F0"/>
+              <path d="M192 178 C192 152, 228 152, 228 178 L224 208 L196 208 Z" fill="#E2E8F0"/>
+              <line x1="238" y1="138" x2="238" y2="208" stroke="#94A3B8" stroke-width="2.5"/>
+              <circle cx="238" cy="136" r="4" fill="#FFC300"/>
+              <g fill="#334155">
+                <circle cx="80" cy="222" r="10"/><circle cx="110" cy="225" r="11"/><circle cx="145" cy="223" r="10"/>
+                <circle cx="275" cy="223" r="10"/><circle cx="310" cy="225" r="11"/><circle cx="342" cy="222" r="10"/>
+              </g>
+            </svg>
+            <div class="mt-3 flex items-center justify-between text-xs text-white/75">
+              <span>Experiência VIP na 1ª fila</span>
+              <span class="font-display font-bold text-[#22D376]">● Ingressos liberados</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA DE EVENTOS (Seção Clara fiel ao Mockup p.9) -->
+  <section id="agenda" class="bg-[#FFFFFF] text-[#0F0F0F] py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-[#00A3F0]/12 text-[#0077B3] font-display font-bold text-xs uppercase tracking-wider mb-3">
+            Agenda Oficial
+          </span>
+          <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight text-[#0F0F0F]">
+            Próximos shows &amp; espetáculos
+          </h2>
+          <p class="text-sm sm:text-base text-neutral-600 mt-1.5">
+            Escolha seu evento e compare na hora o valor padrão com o desconto exclusivo para membros VIP.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar eventos">
+          <button onclick="filterEvents('todos')" id="btnFilterTodos" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#0F0F0F] text-white cursor-pointer">Todos</button>
+          <button onclick="filterEvents('standup')" id="btnFilterStandup" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 cursor-pointer">Stand-up</button>
+          <button onclick="filterEvents('teatro')" id="btnFilterTeatro" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 cursor-pointer">Teatro</button>
+          <button onclick="filterEvents('musica')" id="btnFilterMusica" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-neutral-100 text-neutral-700 hover:bg-neutral-200 cursor-pointer">Música</button>
+        </div>
+      </div>
+
+      <div id="eventsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Injetado via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS VIP (Cartões Ouro & Prata reais do Manual) -->
+  <section id="planos" class="bg-[#0F0F0F] text-white py-16 sm:py-24 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-[#FFC300]/15 text-[#FFC300] font-display font-bold text-xs uppercase tracking-wider mb-3">
+          Cartões Oficiais do Clube
+        </span>
+        <h2 class="font-display font-black text-3xl sm:text-4xl tracking-tight mb-3">
+          Escolha seu nível VIP
+        </h2>
+        <p class="text-sm sm:text-base text-white/75">
+          Identificação digital com código de barras exclusivo para entrada prioritária e descontos imediatos na bilheteria.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <!-- Plano Prata -->
+        <div class="rounded-3xl bg-[#16161A] border border-white/15 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="rounded-2xl overflow-hidden border border-white/10 mb-6 bg-black">
+              <img src="assets/clube-vip-card-silver.jpg" alt="Cartão Clube VIP Prata" class="w-full h-48 object-cover" />
+            </div>
+            <div class="flex items-baseline justify-between gap-2 mb-2">
+              <h3 class="font-display font-extrabold text-2xl">VIP Prata</h3>
+              <div class="text-right">
+                <span class="font-display font-black text-2xl text-[#A2FFF0]">R$ 29,90</span>
+                <span class="text-xs text-white/60">/mês</span>
+              </div>
+            </div>
+            <p class="text-sm text-white/70 mb-5">Ideal para quem frequenta teatro e stand-up todo mês.</p>
+            <ul class="space-y-2.5 text-sm text-white/85 mb-8">
+              <li class="flex items-center gap-2"><span class="text-[#22D376] font-bold">✓</span> Até 30% de desconto em ingressos selecionados</li>
+              <li class="flex items-center gap-2"><span class="text-[#22D376] font-bold">✓</span> Pré-venda exclusiva 24h antes da abertura geral</li>
+              <li class="flex items-center gap-2"><span class="text-[#22D376] font-bold">✓</span> Cartão digital Prata com validação rápida</li>
+              <li class="flex items-center gap-2"><span class="text-[#22D376] font-bold">✓</span> Cancelamento simples sem fidelidade</li>
+            </ul>
+          </div>
+          <button onclick="openModal('prata')" class="w-full py-3.5 rounded-xl bg-white text-[#0F0F0F] hover:bg-[#A2FFF0] font-display font-extrabold text-sm uppercase tracking-wide transition-colors cursor-pointer">
+            Assinar VIP Prata
+          </button>
+        </div>
+
+        <!-- Plano Ouro -->
+        <div class="rounded-3xl bg-gradient-to-b from-[#1E1A0E] to-[#16161A] border-2 border-[#FFC300] p-6 sm:p-8 flex flex-col justify-between relative shadow-2xl shadow-[#FFC300]/10">
+          <span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-[#FFC300] text-[#0F0F0F] font-display font-extrabold text-[11px] uppercase tracking-wider">
+            Mais escolhido
+          </span>
+          <div>
+            <div class="rounded-2xl overflow-hidden border border-[#FFC300]/30 mb-6 bg-black">
+              <img src="assets/clube-vip-card-gold.jpg" alt="Cartão Clube VIP Ouro" class="w-full h-48 object-cover" />
+            </div>
+            <div class="flex items-baseline justify-between gap-2 mb-2">
+              <h3 class="font-display font-extrabold text-2xl text-[#FFC300]">VIP Ouro</h3>
+              <div class="text-right">
+                <span class="font-display font-black text-2xl text-[#FFC300]">R$ 49,90</span>
+                <span class="text-xs text-white/60">/mês</span>
+              </div>
+            </div>
+            <p class="text-sm text-white/75 mb-5">A experiência completa com máximo desconto e acesso prioritário.</p>
+            <ul class="space-y-2.5 text-sm text-white/90 mb-8">
+              <li class="flex items-center gap-2"><span class="text-[#FFC300] font-bold">★</span> Até 50% de desconto em toda a agenda parceira</li>
+              <li class="flex items-center gap-2"><span class="text-[#FFC300] font-bold">★</span> Assentos preferenciais + filas exclusivas no local</li>
+              <li class="flex items-center gap-2"><span class="text-[#FFC300] font-bold">★</span> Sorteios mensais de brindes autografados pelos artistas</li>
+              <li class="flex items-center gap-2"><span class="text-[#FFC300] font-bold">★</span> Direito a 1 acompanhante com desconto VIP</li>
+            </ul>
+          </div>
+          <button onclick="openModal('ouro')" class="w-full py-3.5 rounded-xl bg-[#FFC300] hover:bg-[#ffcf33] text-[#0F0F0F] font-display font-extrabold text-sm uppercase tracking-wide transition-colors cursor-pointer">
+            Quero ser VIP Ouro
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (Fiel ao Mockup p.9) -->
+  <footer id="contato" class="bg-[#0A0A0C] border-t border-white/10 py-14 text-sm text-white/75">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <div class="md:col-span-4 space-y-4">
+          <div class="inline-block ticket-badge rounded-lg px-4 py-2 bg-[#0F0F0F] text-center leading-none">
+            <div class="font-display font-black text-lg tracking-tight text-white">CLUBE VIP</div>
+            <div class="font-display font-bold text-[9px] tracking-[0.22em] text-[#00A3F0] mt-0.5">DE INGRESSOS</div>
+          </div>
+          <p class="text-xs text-white/60 leading-relaxed max-w-xs">
+            Clube de vantagens culturais com descontos exclusivos, filas prioritárias e experiências únicas em eventos.
+          </p>
+        </div>
+
+        <div class="md:col-span-5 space-y-3 text-xs leading-relaxed">
+          <div>
+            <div class="font-bold text-white">Fale Conosco</div>
+            <div>sac@clubevipdeingressos.com</div>
+          </div>
+          <div>
+            <div class="font-bold text-white">Cancelamentos e pagamentos</div>
+            <div>atendimento.clubeplus@clubevipdeingressos.com</div>
+          </div>
+          <div>
+            <div class="font-bold text-white">Horário de atendimento</div>
+            <div>Segunda a sexta-feira, das 9h30 às 18h · Prazo para retorno: até 48h</div>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2.5 text-xs font-medium">
+          <a href="#agenda" class="hover:text-[#A2FFF0]">Agenda</a>
+          <a href="#vantagens" class="hover:text-[#A2FFF0]">Por que ser VIP</a>
+          <a href="#planos" class="hover:text-[#A2FFF0]">Planos VIP</a>
+          <button onclick="openModal('login')" class="text-left hover:text-[#A2FFF0] cursor-pointer">Login</button>
+          <a href="#planos" class="mt-2 inline-flex justify-center px-4 py-2.5 rounded-lg bg-[#FFC300] text-[#0F0F0F] font-display font-extrabold uppercase tracking-wide">
+            Seja VIP
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/50">
+        <span>© Clube VIP de Ingressos · Protótipo web fiel ao Manual de Identidade Visual</span>
+        <a href="https://nlldesign.github.io/#/case/clube-vip-ingressos" target="_blank" rel="noopener noreferrer" class="text-[#A2FFF0] hover:underline">
+          Design &amp; Identidade Visual por Lucas Nellucci →
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL INTERATIVO DE SIMULAÇÃO DE COMPRA / ASSINATURA -->
+  <div id="vipModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModal()">
+    <div class="bg-[#16161A] border border-white/15 rounded-3xl max-w-md w-full p-6 sm:p-8 text-white relative shadow-2xl" onclick="event.stopPropagation()">
+      <button onclick="closeModal()" aria-label="Fechar" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-sm cursor-pointer">✕</button>
+      <div id="modalBadge" class="inline-block px-3 py-1 rounded-full bg-[#00A3F0]/20 text-[#A2FFF0] font-display font-bold text-xs uppercase mb-3"></div>
+      <h3 id="modalTitle" class="font-display font-extrabold text-2xl mb-2"></h3>
+      <p id="modalBody" class="text-sm text-white/75 leading-relaxed mb-6"></p>
+      <div id="modalExtra" class="mb-6"></div>
+      <button onclick="closeModal()" class="w-full py-3 rounded-xl bg-[#FFC300] hover:bg-[#ffcf33] text-[#0F0F0F] font-display font-extrabold text-sm uppercase tracking-wide cursor-pointer">
+        Entendi
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const eventsData = [
+      {
+        id: 'terapia-infernal',
+        category: 'standup',
+        title: 'Rafael Infante — Terapia Infernal',
+        venue: 'Teatro ASPRO · Osasco, SP',
+        date: '30 Mar · 17h30',
+        status: 'Disponível',
+        available: true,
+        priceRegular: 120,
+        priceVip: 60,
+        image: 'assets/mandala-terapia-infernal.jpg'
+      },
+      {
+        id: 'noite-standup-sp',
+        category: 'standup',
+        title: 'Noite de Comédia — Especial VIP',
+        venue: 'Teatro Gamaro · São Paulo, SP',
+        date: '12 Abr · 21h00',
+        status: 'Últimos VIP',
+        available: true,
+        priceRegular: 100,
+        priceVip: 50,
+        image: 'assets/clube-vip-cover.jpg'
+      },
+      {
+        id: 'classicos-teatro',
+        category: 'teatro',
+        title: 'Mostra de Teatro Contemporâneo',
+        venue: 'Teatro Municipal · São Paulo, SP',
+        date: '19 Abr · 20h00',
+        status: 'Disponível',
+        available: true,
+        priceRegular: 140,
+        priceVip: 70,
+        image: 'assets/clube-vip-card-gold.jpg'
+      },
+      {
+        id: 'tributo-rock',
+        category: 'musica',
+        title: 'Tributo Coldplay + Queen Live',
+        venue: 'Espaço Mandala · Grande SP',
+        date: '26 Abr · 20h30',
+        status: 'Disponível',
+        available: true,
+        priceRegular: 160,
+        priceVip: 80,
+        image: 'assets/clube-vip-card-silver.jpg'
+      },
+      {
+        id: 'sessao-esgotada-1',
+        category: 'standup',
+        title: 'Sessão Extra — Stand-up Club',
+        venue: 'Teatro Gamaro · São Paulo, SP',
+        date: '03 Mai · 19h00',
+        status: 'Esgotado',
+        available: false,
+        priceRegular: 110,
+        priceVip: 55,
+        image: 'assets/clube-vip-cover.jpg'
+      },
+      {
+        id: 'festival-humor',
+        category: 'teatro',
+        title: 'Festival Paulista de Humor',
+        venue: 'Teatro Bradesco · São Paulo, SP',
+        date: '10 Mai · 21h00',
+        status: 'Disponível',
+        available: true,
+        priceRegular: 150,
+        priceVip: 75,
+        image: 'assets/mandala-terapia-infernal.jpg'
+      }
+    ];
+
+    function renderEvents(filter = 'todos') {
+      const grid = document.getElementById('eventsGrid');
+      const list = filter === 'todos' ? eventsData : eventsData.filter(e => e.category === filter);
+      grid.innerHTML = list.map(ev => `
+        <article class="event-card rounded-2xl border border-neutral-200 bg-white overflow-hidden flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="relative h-48 bg-[#0F0F0F] overflow-hidden">
+              <img src="${ev.image}" alt="${ev.title}" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md text-[11px] font-display font-bold uppercase ${ev.available ? 'bg-[#22D376] text-[#0F0F0F]' : 'bg-neutral-800 text-white'}">
+                ${ev.status}
+              </span>
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md text-[11px] font-display font-bold bg-[#0F0F0F]/85 text-[#A2FFF0]">
+                -50% VIP
+              </span>
+            </div>
+            <div class="p-5">
+              <div class="text-xs font-semibold text-[#0077B3] mb-1">${ev.date}</div>
+              <h3 class="font-display font-extrabold text-lg text-[#0F0F0F] leading-snug mb-1">${ev.title}</h3>
+              <p class="text-xs text-neutral-500 mb-4">${ev.venue}</p>
+              <div class="flex items-baseline gap-2.5 text-sm">
+                <span class="text-neutral-400 line-through">R$ ${ev.priceRegular}</span>
+                <span class="font-display font-black text-xl text-[#0F0F0F]">R$ ${ev.priceVip}</span>
+                <span class="text-[11px] font-bold text-[#0F8A4B]">com Clube VIP</span>
+              </div>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            ${ev.available
+              ? `<button onclick="openTicketModal('${ev.id}')" class="w-full py-2.5 rounded-lg bg-[#E4362A] hover:bg-[#c92a20] text-white font-display font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer">Compre Aqui</button>`
+              : `<button disabled class="w-full py-2.5 rounded-lg bg-neutral-200 text-neutral-500 font-display font-bold text-xs uppercase tracking-wider cursor-not-allowed">Sessão Esgotada</button>`
+            }
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterEvents(cat) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-[#0F0F0F]', 'text-white');
+        b.classList.add('bg-neutral-100', 'text-neutral-700');
+      });
+      const map = { todos: 'btnFilterTodos', standup: 'btnFilterStandup', teatro: 'btnFilterTeatro', musica: 'btnFilterMusica' };
+      const active = document.getElementById(map[cat]);
+      if (active) {
+        active.classList.remove('bg-neutral-100', 'text-neutral-700');
+        active.classList.add('bg-[#0F0F0F]', 'text-white');
+      }
+      renderEvents(cat);
+    }
+
+    function openTicketModal(id) {
+      const ev = eventsData.find(e => e.id === id);
+      if (!ev) return;
+      document.getElementById('modalBadge').innerText = 'Simulador de Economia VIP';
+      document.getElementById('modalTitle').innerText = ev.title;
+      document.getElementById('modalBody').innerText = `${ev.venue} · ${ev.date}. Com o Cartão VIP Ouro você economiza R$ ${ev.priceRegular - ev.priceVip} por ingresso e entra pela fila exclusiva.`;
+      document.getElementById('modalExtra').innerHTML = `
+        <div class="grid grid-cols-2 gap-3 text-center">
+          <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+            <div class="text-xs text-white/60">Inteira padrão</div>
+            <div class="font-display font-bold text-lg line-through text-white/50">R$ ${ev.priceRegular},00</div>
+          </div>
+          <div class="rounded-xl bg-[#22D376]/15 border border-[#22D376]/40 p-3">
+            <div class="text-xs text-[#A2FFF0]">Membro VIP Ouro</div>
+            <div class="font-display font-black text-xl text-[#22D376]">R$ ${ev.priceVip},00</div>
+          </div>
+        </div>
+      `;
+      document.getElementById('vipModal').classList.remove('hidden');
+    }
+
+    function openModal(type) {
+      const configs = {
+        login: {
+          badge: 'Área do Membro',
+          title: 'Acesso Clube VIP',
+          body: 'Este é um protótipo interativo criado a partir do Manual de Identidade Visual do Clube VIP de Ingressos. Em produção, os membros acessam seu cartão digital com código de barras por aqui.'
+        },
+        prata: {
+          badge: 'VIP Prata · R$ 29,90/mês',
+          title: 'Cartão VIP Prata selecionado',
+          body: 'Até 30% de desconto em ingressos selecionados + pré-venda 24h antecipada. Protótipo funcional desenvolvido para apresentar a marca e a jornada de assinatura.'
+        },
+        ouro: {
+          badge: 'VIP Ouro · R$ 49,90/mês',
+          title: 'Cartão VIP Ouro selecionado',
+          body: 'Até 50% de desconto em toda a agenda, assentos preferenciais, filas exclusivas e sorteios mensais de brindes autografados.'
+        }
+      };
+      const cfg = configs[type];
+      document.getElementById('modalBadge').innerText = cfg.badge;
+      document.getElementById('modalTitle').innerText = cfg.title;
+      document.getElementById('modalBody').innerText = cfg.body;
+      document.getElementById('modalExtra').innerHTML = '';
+      document.getElementById('vipModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('vipModal').classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+    renderEvents('todos');
+  </script>
+</body>
+</html>

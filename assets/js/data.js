@@ -454,6 +454,115 @@ const portfolioProjectsData = {
         {"src":"assets/framer/social-media_8_vNTaCTysJ6TqIjKlrUME51yEthc.png","title":"Clube da Comunidade • Campanha esportiva futsal"}
       ],
       period: "2021 – 2023"
+    },
+    {
+      id: "neogrid-edtech",
+      category: "trabalho",
+      tag: "Design Instrucional &amp; LMS",
+      num: "06",
+      title: "Neogrid — Design Instrucional &amp; Ecossistema LMS",
+      subtitle: "Academia de Liderança, Konviva &amp; Código de Ética • Comunicação corporativa",
+      summary: "Estruturei trilhas de aprendizagem, identidade visual de programas internos e materiais multimídia para capacitar times e clientes na Neogrid.",
+      image: "assets/cases/neogrid-cover.jpg",
+      metrics: [
+        {"val":"7 frentes","label":"Programas e trilhas corporativas"},
+        {"val":"10+ vídeos","label":"Episódios da série DRP Oferta"},
+        {"val":"LMS Konviva","label":"Padronização visual de cursos e banners"}
+      ],
+      desafio: "Os programas internos de treinamento da Neogrid — incluindo Academia de Liderança, Código de Ética, onboarding comercial e lançamentos do produto DRP — precisavam de linguagem visual coesa e materiais didáticos claros para engajar diferentes áreas.",
+      abordagem: "Desenvolvi a identidade da Academia de Liderança, criei banners e capas modulares para o LMS Konviva, ilustrei peças do Código de Ética, produzi certificados de Sales Enablement e editei séries em vídeo para capacitação de produto e vendas.",
+      resultado: "Entreguei um ecossistema visual unificado entre plataforma LMS, apresentações e vídeos, facilitando o onboarding comercial e elevando a clareza dos treinamentos corporativos.",
+      techs: [
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Microsoft Office",
+        "Slack",
+        "Trello",
+        "Design Instrucional",
+        "Direção Visual",
+        "LMS Konviva"
+      ],
+      figmaUrl: null,
+      siteUrl: null,
+      gallery: [
+        {"src":"assets/cases/neogrid-konviva-drp.jpg","title":"Konviva LMS • Capa do curso Novo DRP"},
+        {"src":"assets/cases/neogrid-konviva-banner.jpg","title":"Konviva LMS • Banner externo 1920x360"},
+        {"src":"assets/cases/neogrid-trilha-onboarding.jpg","title":"Trilha de Onboarding Comercial • Identidade visual"},
+        {"src":"assets/cases/neogrid-codigo-etica.jpg","title":"Código de Ética Neogrid • Peça visual corporativa"},
+        {"src":"assets/cases/neogrid-certificado.jpg","title":"Sales Enablement • Certificado oficial YOU"},
+        {"src":"assets/cases/neogrid-blog.jpg","title":"DRP Produto • Capa editorial Blog Neogrid"}
+      ],
+      period: "2023 – 2024"
+    },
+    {
+      id: "clube-vip-ingressos",
+      category: "trabalho",
+      tag: "Branding &amp; Plataforma Web",
+      num: "07",
+      title: "Clube VIP de Ingressos — Identidade Visual &amp; Plataforma Web",
+      subtitle: "Manual de marca completo, cartões de assinatura &amp; protótipo web interativo",
+      summary: "Criei a identidade visual completa, o manual de marca, os cartões Ouro e Prata e o protótipo web do Clube VIP de Ingressos para eventos e entretenimento.",
+      image: "assets/cases/clube-vip-cover.jpg",
+      metrics: [
+        {"val":"50% OFF","label":"Proposta de valor para membros VIP"},
+        {"val":"2 níveis","label":"Cartões oficiais Ouro e Prata"},
+        {"val":"Web live","label":"Protótipo interativo publicado"}
+      ],
+      desafio: "O Clube VIP de Ingressos precisava nascer com uma marca reconhecível no universo de shows, stand-up e teatro, deixando claros os benefícios da assinatura e a experiência de compra de ingressos com desconto.",
+      abordagem: "Desenhei o logotipo em formato de ticket, defini a paleta de alto contraste e os guias de aplicação no manual de identidade visual, criei os cartões digitais Ouro e Prata e transformei o conceito da landing page em um protótipo web funcional.",
+      resultado: "Entreguei um sistema de marca pronto para operação física e digital, além de uma versão web navegável com agenda filtrável, simulador de economia VIP e comparação de planos.",
+      techs: [
+        "Figma",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Branding",
+        "Identidade Visual",
+        "UI Design"
+      ],
+      figmaUrl: null,
+      siteUrl: "https://nlldesign.github.io/clube-vip/",
+      gallery: [
+        {"src":"assets/cases/clube-vip-site-mockup.jpg","title":"Manual de Marca • Mockup da plataforma web e aplicações"},
+        {"src":"assets/cases/clube-vip-card-gold.jpg","title":"Cartão Clube VIP Ouro • Identificação com código de barras"},
+        {"src":"assets/cases/clube-vip-card-silver.jpg","title":"Cartão Clube VIP Prata • Nível intermediário"},
+        {"src":"assets/cases/clube-vip-palette.jpg","title":"Manual de Identidade • Paleta oficial e regras de uso"}
+      ],
+      period: "2024"
+    },
+    {
+      id: "mandala-producoes",
+      category: "trabalho",
+      tag: "Rebranding &amp; Campanhas",
+      num: "08",
+      title: "Produtora Mandala &amp; PipoLand — Rebranding, Campanhas &amp; PDV",
+      subtitle: "Nova identidade visual, key visuals de espetáculos &amp; materiais de ponto de venda",
+      summary: "Conduzi o rebranding da Produtora Mandala, criei key visuals para grandes espetáculos e desenvolvi a identidade, cardápios e embalagens da marca PipoLand.",
+      image: "assets/cases/mandala-cover.jpg",
+      metrics: [
+        {"val":"Rebrand","label":"Nova arquitetura visual minimalista"},
+        {"val":"10+ shows","label":"Peças para teatro, stand-up e música"},
+        {"val":"PDV completo","label":"Cardápios, banners e embalagens PipoLand"}
+      ],
+      desafio: "A Produtora Mandala queria evoluir sua marca para transmitir mais solidez e profissionalismo no mercado de eventos, além de atender múltiplas turnês simultâneas e criar materiais físicos de venda para a operação PipoLand.",
+      abordagem: "Redesenhando o símbolo da mandala em traços limpos de alto contraste, estruturei o manual completo de identidade visual, produzi key visuals multiformato para espetáculos como Terapia Infernal e desenhei cardápios, banners e caixas personalizadas da PipoLand.",
+      resultado: "Consolidei o novo posicionamento visual da produtora em peças digitais e impressas, acelerando a produção de campanhas para turnês e padronizando a comunicação nos pontos de venda.",
+      techs: [
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Figma",
+        "Rebranding",
+        "Direção de Arte",
+        "Design Editorial &amp; PDV"
+      ],
+      figmaUrl: null,
+      siteUrl: null,
+      gallery: [
+        {"src":"assets/cases/mandala-rebrand-antes-depois.jpg","title":"Rebranding Produtora Mandala • Comparativo antes e depois"},
+        {"src":"assets/cases/mandala-terapia-infernal.jpg","title":"Campanha Terapia Infernal • Key visual de bilheteria"},
+        {"src":"assets/cases/mandala-pipoland-cardapio.jpg","title":"PipoLand • Cardápio completo A4 para ponto de venda"},
+        {"src":"assets/cases/mandala-bairro-legal.jpg","title":"Bairro Legal • Banner impresso 90x120cm"}
+      ],
+      period: "2024 – 2025"
     }
   ],
   en: [
@@ -632,6 +741,115 @@ const portfolioProjectsData = {
         {"src":"assets/framer/social-media_8_vNTaCTysJ6TqIjKlrUME51yEthc.png","title":"Clube da Comunidade • Youth futsal campaign"}
       ],
       period: "2021 – 2023"
+    },
+    {
+      id: "neogrid-edtech",
+      category: "trabalho",
+      tag: "Instructional Design &amp; LMS",
+      num: "06",
+      title: "Neogrid — Instructional Design &amp; LMS Ecosystem",
+      subtitle: "Leadership Academy, Konviva &amp; Code of Ethics • Corporate learning",
+      summary: "I structured corporate learning tracks, internal program visual identities, and multimedia assets to train teams and clients at Neogrid.",
+      image: "assets/cases/neogrid-cover.jpg",
+      metrics: [
+        {"val":"7 tracks","label":"Corporate learning programs"},
+        {"val":"10+ videos","label":"DRP Offer training episodes"},
+        {"val":"Konviva LMS","label":"Unified course &amp; banner system"}
+      ],
+      desafio: "Neogrid’s internal training initiatives — including the Leadership Academy, Code of Ethics, commercial onboarding, and DRP product launches — needed a cohesive visual language and clearer learning materials across departments.",
+      abordagem: "I designed the Leadership Academy brand identity, created modular course covers and banners for the Konviva LMS, illustrated Code of Ethics assets, built Sales Enablement certificates, and edited product and commercial training video series.",
+      resultado: "I delivered a unified visual ecosystem spanning the LMS platform, slide decks, and video episodes, streamlining commercial onboarding and making corporate training clearer.",
+      techs: [
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Microsoft Office",
+        "Slack",
+        "Trello",
+        "Instructional Design",
+        "Visual Direction",
+        "Konviva LMS"
+      ],
+      figmaUrl: null,
+      siteUrl: null,
+      gallery: [
+        {"src":"assets/cases/neogrid-konviva-drp.jpg","title":"Konviva LMS • New DRP course cover"},
+        {"src":"assets/cases/neogrid-konviva-banner.jpg","title":"Konviva LMS • External portal banner 1920x360"},
+        {"src":"assets/cases/neogrid-trilha-onboarding.jpg","title":"Commercial Onboarding Track • Visual identity"},
+        {"src":"assets/cases/neogrid-codigo-etica.jpg","title":"Neogrid Code of Ethics • Corporate visual piece"},
+        {"src":"assets/cases/neogrid-certificado.jpg","title":"Sales Enablement • Official YOU certificate"},
+        {"src":"assets/cases/neogrid-blog.jpg","title":"DRP Product • Neogrid Blog editorial cover"}
+      ],
+      period: "2023 – 2024"
+    },
+    {
+      id: "clube-vip-ingressos",
+      category: "trabalho",
+      tag: "Branding &amp; Web Platform",
+      num: "07",
+      title: "Clube VIP de Ingressos — Brand Identity &amp; Web Platform",
+      subtitle: "Full brand guidelines, membership cards &amp; interactive web prototype",
+      summary: "I created the complete visual identity, brand book, Gold and Silver membership cards, and live web prototype for Clube VIP de Ingressos.",
+      image: "assets/cases/clube-vip-cover.jpg",
+      metrics: [
+        {"val":"50% OFF","label":"Core VIP member value proposition"},
+        {"val":"2 tiers","label":"Official Gold &amp; Silver cards"},
+        {"val":"Web live","label":"Interactive prototype shipped"}
+      ],
+      desafio: "Clube VIP de Ingressos needed a recognizable brand for live shows, comedy, and theater that clearly communicated membership perks and discounted ticketing from first glance.",
+      abordagem: "I designed the ticket-shaped logotype, defined a high-contrast color palette and usage rules in the brand guidelines, created the Gold and Silver digital membership cards, and built the landing page mockup into an interactive web prototype.",
+      resultado: "I delivered a complete brand system ready for print and digital channels alongside a working web prototype with event filtering, a VIP savings simulator, and membership tier comparison.",
+      techs: [
+        "Figma",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Branding",
+        "Brand Identity",
+        "UI Design"
+      ],
+      figmaUrl: null,
+      siteUrl: "https://nlldesign.github.io/clube-vip/",
+      gallery: [
+        {"src":"assets/cases/clube-vip-site-mockup.jpg","title":"Brand Book • Web platform mockup &amp; physical applications"},
+        {"src":"assets/cases/clube-vip-card-gold.jpg","title":"Clube VIP Gold Card • Membership barcode pass"},
+        {"src":"assets/cases/clube-vip-card-silver.jpg","title":"Clube VIP Silver Card • Standard membership pass"},
+        {"src":"assets/cases/clube-vip-palette.jpg","title":"Brand Guidelines • Official palette &amp; usage rules"}
+      ],
+      period: "2024"
+    },
+    {
+      id: "mandala-producoes",
+      category: "trabalho",
+      tag: "Rebranding &amp; Campaigns",
+      num: "08",
+      title: "Mandala Produções &amp; PipoLand — Rebranding, Campaigns &amp; Retail",
+      subtitle: "New visual identity, live show key visuals &amp; point-of-sale packaging",
+      summary: "I led the Mandala Produções rebranding, designed key visuals for live theater and comedy tours, and created PipoLand’s brand, menus, and packaging.",
+      image: "assets/cases/mandala-cover.jpg",
+      metrics: [
+        {"val":"Rebrand","label":"Modern high-contrast identity system"},
+        {"val":"10+ shows","label":"Theater, comedy &amp; live music campaigns"},
+        {"val":"Full POS","label":"PipoLand menus, banners &amp; packaging"}
+      ],
+      desafio: "Mandala Produções needed to elevate its brand to convey stronger professionalism in live entertainment while simultaneously shipping multi-format tour campaigns and physical point-of-sale materials for PipoLand.",
+      abordagem: "I redesigned the mandala emblem with clean high-contrast geometry, wrote the full brand guidelines, produced multi-format key visuals for live tours such as Terapia Infernal, and designed PipoLand’s A4 menus, A3 banners, and custom popcorn packaging.",
+      resultado: "I unified the producer’s new visual positioning across digital and print touchpoints, speeding up tour campaign rollouts and standardizing retail presentation.",
+      techs: [
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Figma",
+        "Rebranding",
+        "Art Direction",
+        "Editorial &amp; POS Design"
+      ],
+      figmaUrl: null,
+      siteUrl: null,
+      gallery: [
+        {"src":"assets/cases/mandala-rebrand-antes-depois.jpg","title":"Mandala Produções Rebrand • Before &amp; after comparison"},
+        {"src":"assets/cases/mandala-terapia-infernal.jpg","title":"Terapia Infernal Tour • Ticketing key visual"},
+        {"src":"assets/cases/mandala-pipoland-cardapio.jpg","title":"PipoLand • Full A4 point-of-sale menu"},
+        {"src":"assets/cases/mandala-bairro-legal.jpg","title":"Bairro Legal • 90x120cm print banner"}
+      ],
+      period: "2024 – 2025"
     }
   ]
 };
