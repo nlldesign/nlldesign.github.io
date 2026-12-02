@@ -520,7 +520,7 @@ const portfolioProjectsData = {
         "UI Design"
       ],
       figmaUrl: null,
-      siteUrl: "https://nlldesign.github.io/clube-vip/",
+      siteUrl: "https://clube-vip-de-ingressos.vercel.app/",
       gallery: [
         {"src":"assets/cases/clube-vip-site-mockup.jpg","title":"Manual de Marca • Mockup da plataforma web e aplicações"},
         {"src":"assets/cases/clube-vip-card-gold.jpg","title":"Cartão Clube VIP Ouro • Identificação com código de barras"},
@@ -807,7 +807,7 @@ const portfolioProjectsData = {
         "UI Design"
       ],
       figmaUrl: null,
-      siteUrl: "https://nlldesign.github.io/clube-vip/",
+      siteUrl: "https://clube-vip-de-ingressos.vercel.app/",
       gallery: [
         {"src":"assets/cases/clube-vip-site-mockup.jpg","title":"Brand Book • Web platform mockup &amp; physical applications"},
         {"src":"assets/cases/clube-vip-card-gold.jpg","title":"Clube VIP Gold Card • Membership barcode pass"},
