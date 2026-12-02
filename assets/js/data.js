@@ -509,7 +509,7 @@ const portfolioProjectsData = {
         {"val":"Manual + Web","label":"Regras de uso, cartões e protótipo no ar"}
       ],
       desafio: "O Clube VIP de Ingressos precisava nascer com uma marca forte e imediatamente reconhecível no universo de entretenimento, equilibrando nostalgia de bilheteria com modernidade para comunicar assinatura e economia de até 50%.",
-      abordagem: "Documentei toda a criação no manual de marca: parti de esboços à mão e avaliei quatro caminhos descartados (sombra retrô 3D, serifada vintage em camadas, fundo verde com engrenagem mecânica e versão P&amp;B formal) até chegar ao ticket clássico com destaque em CLUBE VIP. Defini a paleta estratégica de sete cores, regras de uso correto e incorreto, aplicações reais, os cartões Ouro e Prata e levei o layout para um protótipo web interativo.",
+      abordagem: "Documentei toda a criação no manual de marca: parti de esboços à mão e avaliei quatro caminhos descartados (sombra retrô 3D, serifada vintage em camadas, fundo verde com engrenagem mecânica e versão P&B formal) até chegar ao ticket clássico com destaque em CLUBE VIP. Defini a paleta estratégica de sete cores, regras de uso correto e incorreto, aplicações reais, os cartões Ouro e Prata e levei o layout para um protótipo web interativo.",
       resultado: "Entreguei um manual de identidade visual completo que orienta aplicações impressas e digitais sem perda de contraste, junto aos cartões oficiais de membro e a uma plataforma web navegável publicada.",
       techs: [
         "Figma",
@@ -582,7 +582,7 @@ const portfolioProjectsData = {
         {"val":"Cross-promo","label":"Caixa de pipoca com QR para shows da Mandala"}
       ],
       desafio: "Nos teatros e eventos da Produtora Mandala, a operação de pipocas e lanches PipoLand precisava chamar atenção rapidamente antes das sessões e nos intervalos, agilizar a leitura de preços na fila e ainda converter o público em novos ingressos.",
-      abordagem: "Projetei cada formato com um papel claro na jornada do espectador dentro do Figma e ferramentas gráficas: telões panorâmicos 4x8m para despertar apetite na plateia (combos de pipoca, batata, refri, churros e hot dog), banners verticais de 100x200cm e cartazes A3/A5 como âncora visual no foyer, placas de preço 100x160cm e cardápios frente e verso A4 com QR Code para agilizar o pedido no balcão, além de uma faca de caixa de pipoca personalizada com QR Codes de espetáculos como Gato Galáctico, Gabriel &amp; Shirley e Show do Mussa.",
+      abordagem: "Projetei cada formato com um papel claro na jornada do espectador dentro do Figma e ferramentas gráficas: telões panorâmicos 4x8m para despertar apetite na plateia (combos de pipoca, batata, refri, churros e hot dog), banners verticais de 100x200cm e cartazes A3/A5 como âncora visual no foyer, placas de preço 100x160cm e cardápios frente e verso A4 com QR Code para agilizar o pedido no balcão, além de uma faca de caixa de pipoca personalizada com QR Codes de espetáculos como Gato Galáctico, Gabriel & Shirley e Show do Mussa.",
       resultado: "Estruturei um ecossistema de ponto de venda alegre, padronizado e fácil de atualizar a cada turnê, transformando até a embalagem de consumo em canal direto de venda de ingressos.",
       techs: [
         "Figma",
@@ -907,7 +907,7 @@ const portfolioProjectsData = {
         {"val":"Cross-promo","label":"Popcorn box with QR for Mandala shows"}
       ],
       desafio: "Inside Produtora Mandala’s theater venues, PipoLand’s snack and popcorn stand needed to spark appetite quickly before curtain and at intermission, speed up counter ordering, and convert snack buyers into ticket buyers.",
-      abordagem: "I designed every format in Figma and print tools with a clear venue role: widescreen 4x8m LED frames (popcorn, fries, soda, churros, and hot dog promos) to draw attention inside the auditorium, 100x200cm vertical banners and A3/A5 posters to anchor foyer traffic, 100x160cm price boards and front/back A4 QR Code menus to simplify counter selection, and a die-cut popcorn box featuring QR codes for upcoming Mandala shows such as Gato Galáctico, Gabriel &amp; Shirley, and Show do Mussa.",
+      abordagem: "I designed every format in Figma and print tools with a clear venue role: widescreen 4x8m LED frames (popcorn, fries, soda, churros, and hot dog promos) to draw attention inside the auditorium, 100x200cm vertical banners and A3/A5 posters to anchor foyer traffic, 100x160cm price boards and front/back A4 QR Code menus to simplify counter selection, and a die-cut popcorn box featuring QR codes for upcoming Mandala shows such as Gato Galáctico, Gabriel & Shirley, and Show do Mussa.",
       resultado: "I delivered a playful, standardized retail system that scales easily across tours and turns every popcorn box into a direct ticketing touchpoint.",
       techs: [
         "Figma",
