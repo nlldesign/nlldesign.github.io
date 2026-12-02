@@ -55,7 +55,7 @@ nlldesign.github.io/
     ├── css/
     │   └── styles.css          # Design tokens, tema dark/light, coverflow, marquee e reduced-motion
     ├── js/
-    │   ├── data.js             # Traduções PT/EN, catálogo de 42 projetos, 10 ferramentas e 48 extras Social Media
+    │   ├── data.js             # Traduções PT/EN, catálogo de 43 projetos, 10 ferramentas e 48 extras Social Media
     │   └── app.js              # Roteador SPA, carrosséis, marquee, lightbox, acessibilidade e GTM
     ├── miro-icon.svg           # Ícone vetorial do Miro (adicionado ao stack de ferramentas)
     ├── framer/                 # Assets originais exportados do Framer (9 ícones + telas + 54 peças)
@@ -103,7 +103,7 @@ nlldesign.github.io/
 
 ---
 
-## 4. Inventário Completo dos 42 Projetos
+## 4. Inventário Completo dos 43 Projetos
 
 ### 4.1 Estudos de Caso — Product Design, Branding & UX (9)
 | # | ID | Projeto (PT) | Período | Categoria |
@@ -143,7 +143,7 @@ nlldesign.github.io/
 | 21 | `strafebet-mvp` | StrafeBet MVP | AI Studio | 2025 – 2026 |
 | 22 | `oklch-admin` | Painel Administrativo OKLCH | Gemini Canvas | 2025 – 2026 |
 
-### 4.4 Jogos & Experiências 3D no Navegador (16)
+### 4.4 Jogos & Experiências 3D no Navegador (17)
 | # | ID | Jogo | Stack / Estilo | Período |
 | :-: | :--- | :--- | :--- | :--- |
 | 23 | `corpo-seco` | Corpo Seco: A Maldição do Vale | Three.js • Suspense 3D | 2025 – 2026 |
@@ -162,6 +162,7 @@ nlldesign.github.io/
 | 36 | `wizard-castle` | Wizard Castle — FPS Retrô 3D | Three.js • Ação Retrô | 2025 – 2026 |
 | 37 | `forge-of-shadows` | Forge of Shadows | Pixel Art • RPG de Masmorra | 2025 – 2026 |
 | 38 | `jogos-mortais` | Jogos Mortais — O Teste Final | Three.js • Escape Room 3D | 2025 – 2026 |
+| 39 | `salve-se-pim` | Salve-se (PIM) — Board Game no Figma | Figma • Board Game 4v1 | 2023 |
 
 ---
 

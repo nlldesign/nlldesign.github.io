@@ -1419,6 +1419,42 @@ const gameProjectsData = {
       embedUrl: null,
       gallery: [],
       period: "2025 – 2026"
+    },
+    {
+      id: "salve-se-pim",
+      category: "jogos",
+      tag: "Figma • Board Game 4v1",
+      num: "17",
+      title: "Salve-se (PIM) — Board Game no Figma",
+      subtitle: "Jogo assimétrico 4v1 inspirado em Dead by Daylight, jogável direto no canvas do Figma",
+      summary: "Criei um jogo de tabuleiro assimétrico inspirado em Dead by Daylight para o PIM da UNIP, totalmente jogável dentro do Figma com fichas arrastáveis, plugin de dado, 4 geradores, barricadas, jaula e manual ilustrado.",
+      image: "assets/cases/pim-salve-se-tabuleiro.jpg",
+      metrics: [
+        {"val":"4v1","label":"4 vítimas contra 1 monstro em tabuleiro assimétrico"},
+        {"val":"4 geradores","label":"Ative todos para destrancar a saída"},
+        {"val":"100% Figma","label":"Jogável no canvas com fichas e plugin de dado"}
+      ],
+      desafio: "Transformar a tensão de sobrevivência assimétrica de Dead by Daylight em um protótipo de board game físico que pudesse ser testado e jogado remotamente por qualquer pessoa — mesmo sem experiência em ferramentas de design.",
+      abordagem: "Desenhei toda a experiência no Figma do rascunho em caderno até o Tabuleiro v2: criei 24 casas temáticas (Gerador, Madeira como proteção, Jaula, Salve para resgate e Saída), fichas arrastáveis (V e M), cartões editáveis de jogadores, cartas ilustradas de Vilão e Vítima, planta baixa de labirinto, integração com o plugin Roll 1 die e um manual completo (Instruction 0.0.2) ensinando regras e navegação no canvas.",
+      resultado: "Entreguei um protótipo jogável de ponta a ponta direto no Figma para o projeto interdisciplinar da UNIP, validando o balanceamento entre 4 vítimas (3 pontos de vida, movimento apenas à frente) e 1 monstro (movimento livre em qualquer direção).",
+      techs: [
+        "Figma",
+        "Game Design",
+        "Board Game",
+        "Prototipagem Jogável",
+        "Plugin Roll 1 die",
+        "Documentação de Regras"
+      ],
+      vercelUrl: null,
+      githubUrl: null,
+      embedUrl: null,
+      gallery: [
+        {"src":"assets/cases/pim-salve-se-tabuleiro.jpg","title":"Tabuleiro v2 • Tabuleiro Salve-se, cartões de jogadores, dado central e fichas arrastáveis"},
+        {"src":"assets/cases/pim-salve-se-regras.jpg","title":"Instruction 0.0.2 • Manual completo de regras, mecânicas 4v1 e guia de uso no Figma"},
+        {"src":"assets/cases/pim-salve-se-mapa.jpg","title":"Planta do Labirinto • Mapa top-down com celas, corredores e porta de saída"},
+        {"src":"assets/cases/pim-salve-se-conceito.jpg","title":"Documentação & Conceito • Rascunho original em caderno e cartas de Vilão e Vítima"}
+      ],
+      period: "2023"
     }
   ],
   en: [
@@ -1909,6 +1945,42 @@ const gameProjectsData = {
       embedUrl: null,
       gallery: [],
       period: "2025 – 2026"
+    },
+    {
+      id: "salve-se-pim",
+      category: "jogos",
+      tag: "Figma • 4v1 Board Game",
+      num: "17",
+      title: "Salve-se (PIM) — Board Game in Figma",
+      subtitle: "Asymmetric 4v1 survival game inspired by Dead by Daylight, playable directly on Figma canvas",
+      summary: "I created an asymmetric board game inspired by Dead by Daylight for UNIP’s PIM project, fully playable inside Figma with draggable tokens, dice plugin, 4 generators, barricades, cage rescue, and an illustrated rulebook.",
+      image: "assets/cases/pim-salve-se-tabuleiro.jpg",
+      metrics: [
+        {"val":"4v1","label":"4 victims vs. 1 monster on an asymmetric board"},
+        {"val":"4 generators","label":"Activate all four to unlock the exit"},
+        {"val":"100% Figma","label":"Playable on canvas with tokens &amp; dice plugin"}
+      ],
+      desafio: "I needed to translate Dead by Daylight’s asymmetric survival tension into a physical board game prototype that anyone could test and play remotely — even without prior design tool experience.",
+      abordagem: "I designed the entire experience in Figma from a hand-drawn notebook sketch to Tabuleiro v2: 24 themed perimeter tiles (Generator, Wood barricade, Cage, Rescue, and Exit), draggable V and M tokens, editable player cards, illustrated Villain and Victim cards, a top-down maze layout, Roll 1 die plugin integration, and a full rulebook (Instruction 0.0.2) teaching game mechanics and canvas navigation.",
+      resultado: "I delivered an end-to-end playable prototype directly inside Figma for UNIP’s interdisciplinary project, validating the balance between 4 Victims (3 health points, forward-only movement) and 1 Monster (free directional movement).",
+      techs: [
+        "Figma",
+        "Game Design",
+        "Board Game",
+        "Playable Prototyping",
+        "Roll 1 die Plugin",
+        "Rules Documentation"
+      ],
+      vercelUrl: null,
+      githubUrl: null,
+      embedUrl: null,
+      gallery: [
+        {"src":"assets/cases/pim-salve-se-tabuleiro.jpg","title":"Tabuleiro v2 • Salve-se board, player cards, central die &amp; draggable tokens"},
+        {"src":"assets/cases/pim-salve-se-regras.jpg","title":"Instruction 0.0.2 • Complete 4v1 rulebook &amp; Figma canvas guide"},
+        {"src":"assets/cases/pim-salve-se-mapa.jpg","title":"Maze Floorplan • Top-down map with cells, corridors &amp; exit door"},
+        {"src":"assets/cases/pim-salve-se-conceito.jpg","title":"Concept &amp; Docs • Original notebook sketch &amp; Villain/Victim cards"}
+      ],
+      period: "2023"
     }
   ]
 };
