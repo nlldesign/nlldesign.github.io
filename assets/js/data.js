@@ -458,20 +458,20 @@ const portfolioProjectsData = {
     {
       id: "neogrid-edtech",
       category: "trabalho",
-      tag: "Design Instrucional &amp; LMS",
+      tag: "Série de Treinamento &amp; Design Instrucional",
       num: "06",
-      title: "Neogrid — Design Instrucional &amp; Ecossistema LMS",
-      subtitle: "Academia de Liderança, Konviva &amp; Código de Ética • Comunicação corporativa",
-      summary: "Estruturei trilhas de aprendizagem, identidade visual de programas internos e materiais multimídia para capacitar times e clientes na Neogrid.",
-      image: "assets/cases/neogrid-cover.jpg",
+      title: "Neogrid — Temporada DRP (Série Salto em Vendas)",
+      subtitle: "Criação visual, 11 módulos de capacitação &amp; 26 episódios em vídeo no LMS Konviva",
+      summary: "Estruturei a identidade visual e os materiais da Temporada DRP na série Salto em Vendas, transformando o treinamento técnico e comercial da Neogrid em uma jornada temática de cinema no LMS Konviva.",
+      image: "assets/cases/neogrid-drp-cinema-entrega.jpg",
       metrics: [
-        {"val":"7 frentes","label":"Programas e trilhas corporativas"},
-        {"val":"10+ vídeos","label":"Episódios da série DRP Oferta"},
-        {"val":"LMS Konviva","label":"Padronização visual de cursos e banners"}
+        {"val":"11 módulos","label":"Trilha completa da Temporada DRP"},
+        {"val":"26 vídeos","label":"20 episódios Oferta + 6 DRP Produto"},
+        {"val":"Cinema &amp; LMS","label":"Direção visual Salto em Vendas no Konviva"}
       ],
-      desafio: "Os programas internos de treinamento da Neogrid — incluindo Academia de Liderança, Código de Ética, onboarding comercial e lançamentos do produto DRP — precisavam de linguagem visual coesa e materiais didáticos claros para engajar diferentes áreas.",
-      abordagem: "Desenvolvi a identidade da Academia de Liderança, criei banners e capas modulares para o LMS Konviva, ilustrei peças do Código de Ética, produzi certificados de Sales Enablement e editei séries em vídeo para capacitação de produto e vendas.",
-      resultado: "Entreguei um ecossistema visual unificado entre plataforma LMS, apresentações e vídeos, facilitando o onboarding comercial e elevando a clareza dos treinamentos corporativos.",
+      desafio: "Os treinamentos de DRP da Neogrid reuniam conteúdos densos de produto, precificação e abordagem comercial. Eu precisava dar ritmo de série à Temporada DRP dentro do projeto Salto em Vendas, mantendo clareza didática e unidade visual no LMS Konviva.",
+      abordagem: "Desenvolvi a linguagem visual inspirada em sala de cinema para as capas dos episódios de DRP Produto (Entrega de Valor, Módulos, Funcionalidades e Encerramento), criei a peça Clube de Vendas, padronizei capas e banners no Konviva LMS e apoiei os 11 módulos da trilha, quizzes e peças editoriais do Blog Neogrid.",
+      resultado: "Entreguei uma temporada coesa com 26 episódios em vídeo divididos entre DRP Oferta e DRP Produto, além de capas modulares no Konviva LMS e materiais de apoio que tornaram a capacitação comercial mais visual e fácil de acompanhar.",
       techs: [
         "Adobe Illustrator",
         "Adobe Photoshop",
@@ -485,32 +485,32 @@ const portfolioProjectsData = {
       figmaUrl: null,
       siteUrl: null,
       gallery: [
-        {"src":"assets/cases/neogrid-konviva-drp.jpg","title":"Konviva LMS • Capa do curso Novo DRP"},
-        {"src":"assets/cases/neogrid-konviva-banner.jpg","title":"Konviva LMS • Banner externo 1920x360"},
-        {"src":"assets/cases/neogrid-trilha-onboarding.jpg","title":"Trilha de Onboarding Comercial • Identidade visual"},
-        {"src":"assets/cases/neogrid-codigo-etica.jpg","title":"Código de Ética Neogrid • Peça visual corporativa"},
-        {"src":"assets/cases/neogrid-certificado.jpg","title":"Sales Enablement • Certificado oficial YOU"},
-        {"src":"assets/cases/neogrid-blog.jpg","title":"DRP Produto • Capa editorial Blog Neogrid"}
+        {"src":"assets/cases/neogrid-drp-cinema-entrega.jpg","title":"Série Salto em Vendas • Capa ilustrada Episódio 4 — Entrega de Valor"},
+        {"src":"assets/cases/neogrid-drp-cinema-encerramento.jpg","title":"Temporada DRP • Capa ilustrada de Encerramento do Treinamento"},
+        {"src":"assets/cases/neogrid-drp-clube-vendas.jpg","title":"DRP Produto • Peça visual Clube de Vendas"},
+        {"src":"assets/cases/neogrid-konviva-drp.jpg","title":"Konviva LMS • Capa modular do curso Novo DRP"},
+        {"src":"assets/cases/neogrid-konviva-banner.jpg","title":"Konviva LMS • Banner externo do portal de treinamento"},
+        {"src":"assets/cases/neogrid-blog.jpg","title":"DRP Produto • Capa editorial para o Blog Neogrid"}
       ],
       period: "2023 – 2024"
     },
     {
       id: "clube-vip-ingressos",
       category: "trabalho",
-      tag: "Branding &amp; Plataforma Web",
+      tag: "Branding &amp; Manual de Marca",
       num: "07",
-      title: "Clube VIP de Ingressos — Identidade Visual &amp; Plataforma Web",
-      subtitle: "Manual de marca completo, cartões de assinatura &amp; protótipo web interativo",
-      summary: "Criei a identidade visual completa, o manual de marca, os cartões Ouro e Prata e o protótipo web do Clube VIP de Ingressos para eventos e entretenimento.",
+      title: "Clube VIP de Ingressos — Branding &amp; Identidade Visual",
+      subtitle: "Do conceito e versões descartadas ao manual de marca, cartões VIP e protótipo web",
+      summary: "Construí a marca Clube VIP de Ingressos do zero: dos rascunhos em papel e versões descartadas até o logotipo final em formato de ticket, o manual completo de identidade visual, os cartões Ouro e Prata e o protótipo web.",
       image: "assets/cases/clube-vip-cover.jpg",
       metrics: [
-        {"val":"50% OFF","label":"Proposta de valor para membros VIP"},
-        {"val":"2 níveis","label":"Cartões oficiais Ouro e Prata"},
-        {"val":"Web live","label":"Protótipo interativo publicado"}
+        {"val":"4 descartes","label":"Versões exploradas até o logo final"},
+        {"val":"7 cores","label":"Paleta oficial com papel estratégico"},
+        {"val":"Manual + Web","label":"Regras de uso, cartões e protótipo no ar"}
       ],
-      desafio: "O Clube VIP de Ingressos precisava nascer com uma marca reconhecível no universo de shows, stand-up e teatro, deixando claros os benefícios da assinatura e a experiência de compra de ingressos com desconto.",
-      abordagem: "Desenhei o logotipo em formato de ticket, defini a paleta de alto contraste e os guias de aplicação no manual de identidade visual, criei os cartões digitais Ouro e Prata e transformei o conceito da landing page em um protótipo web funcional.",
-      resultado: "Entreguei um sistema de marca pronto para operação física e digital, além de uma versão web navegável com agenda filtrável, simulador de economia VIP e comparação de planos.",
+      desafio: "O Clube VIP de Ingressos precisava nascer com uma marca forte e imediatamente reconhecível no universo de entretenimento, equilibrando nostalgia de bilheteria com modernidade para comunicar assinatura e economia de até 50%.",
+      abordagem: "Documentei toda a criação no manual de marca: parti de esboços à mão e avaliei quatro caminhos descartados (sombra retrô 3D, serifada vintage em camadas, fundo verde com engrenagem mecânica e versão P&amp;B formal) até chegar ao ticket clássico com destaque em CLUBE VIP. Defini a paleta estratégica de sete cores, regras de uso correto e incorreto, aplicações reais, os cartões Ouro e Prata e levei o layout para um protótipo web interativo.",
+      resultado: "Entreguei um manual de identidade visual completo que orienta aplicações impressas e digitais sem perda de contraste, junto aos cartões oficiais de membro e a uma plataforma web navegável publicada.",
       techs: [
         "Figma",
         "Adobe Illustrator",
@@ -522,45 +522,83 @@ const portfolioProjectsData = {
       figmaUrl: null,
       siteUrl: "https://clube-vip-de-ingressos.vercel.app/",
       gallery: [
-        {"src":"assets/cases/clube-vip-site-mockup.jpg","title":"Manual de Marca • Mockup da plataforma web e aplicações"},
-        {"src":"assets/cases/clube-vip-card-gold.jpg","title":"Cartão Clube VIP Ouro • Identificação com código de barras"},
-        {"src":"assets/cases/clube-vip-card-silver.jpg","title":"Cartão Clube VIP Prata • Nível intermediário"},
-        {"src":"assets/cases/clube-vip-palette.jpg","title":"Manual de Identidade • Paleta oficial e regras de uso"}
+        {"src":"assets/cases/clube-vip-conceito-descartes.jpg","title":"Manual de Marca • Esboços, 4 versões descartadas e conceito final em ticket"},
+        {"src":"assets/cases/clube-vip-palette.jpg","title":"Manual de Marca • Paleta estratégica de 7 cores e regras de uso"},
+        {"src":"assets/cases/clube-vip-site-mockup.jpg","title":"Manual de Marca • Aplicações em camiseta, placa e plataforma web"},
+        {"src":"assets/cases/clube-vip-card-gold.jpg","title":"Cartão Clube VIP Ouro • Passaporte de membro com código de barras"},
+        {"src":"assets/cases/clube-vip-card-silver.jpg","title":"Cartão Clube VIP Prata • Nível intermediário de assinatura"}
       ],
       period: "2024"
     },
     {
       id: "mandala-producoes",
       category: "trabalho",
-      tag: "Rebranding &amp; Campanhas",
+      tag: "Rebranding &amp; Posicionamento",
       num: "08",
-      title: "Produtora Mandala &amp; PipoLand — Rebranding, Campanhas &amp; PDV",
-      subtitle: "Nova identidade visual, key visuals de espetáculos &amp; materiais de ponto de venda",
-      summary: "Conduzi o rebranding da Produtora Mandala, criei key visuals para grandes espetáculos e desenvolvi a identidade, cardápios e embalagens da marca PipoLand.",
+      title: "Produtora Mandala — Rebranding &amp; Posicionamento",
+      subtitle: "Nova marca, manual de identidade visual &amp; divulgação de espetáculos produzidos pela casa",
+      summary: "Conduzi o rebranding estratégico de Mandala Entretenimento para Produtora Mandala, estruturando o novo logo, o manual completo de marca e campanhas de divulgação para artistas de teatro e humor produzidos pela produtora.",
       image: "assets/cases/mandala-cover.jpg",
       metrics: [
-        {"val":"Rebrand","label":"Nova arquitetura visual minimalista"},
-        {"val":"10+ shows","label":"Peças para teatro, stand-up e música"},
-        {"val":"PDV completo","label":"Cardápios, banners e embalagens PipoLand"}
+        {"val":"Rebranding","label":"De Mandala Entretenimento a Produtora Mandala"},
+        {"val":"6 cores + grad.","label":"Paleta madura, Barlow Condensed e margens"},
+        {"val":"Divulgação","label":"Peças de shows teatrais produzidos pela Mandala"}
       ],
-      desafio: "A Produtora Mandala queria evoluir sua marca para transmitir mais solidez e profissionalismo no mercado de eventos, além de atender múltiplas turnês simultâneas e criar materiais físicos de venda para a operação PipoLand.",
-      abordagem: "Redesenhando o símbolo da mandala em traços limpos de alto contraste, estruturei o manual completo de identidade visual, produzi key visuals multiformato para espetáculos como Terapia Infernal e desenhei cardápios, banners e caixas personalizadas da PipoLand.",
-      resultado: "Consolidei o novo posicionamento visual da produtora em peças digitais e impressas, acelerando a produção de campanhas para turnês e padronizando a comunicação nos pontos de venda.",
+      desafio: "A antiga marca Mandala Entretenimento usava cores muito saturadas e traços ligados a eventos informais. A empresa precisava amadurecer seu posicionamento visual para transmitir solidez, sofisticação e capacidade de produzir grandes espetáculos e eventos corporativos.",
+      abordagem: "Conduzi o reposicionamento completo na apresentação de rebrand e no manual de identidade visual sob quatro pilares: minimalismo estratégico, mandala estilizada contemporânea, tipografia robusta em caixa alta (Barlow Condensed) e alto contraste. Defini a paleta de seis tons, gradientes verde/grafite (50%/50% e 15%/85%), margens de segurança de 10px ou 5cm, usos corretos e incorretos e aplicações físicas. Paralelamente, criei materiais de divulgação para espetáculos de teatro e stand-up produzidos pela própria Mandala, como Terapia Infernal com Rafael Infante.",
+      resultado: "Consolidei a nova fase da Produtora Mandala com um sistema visual maduro e versátil para ecobags, uniformes, sinalização externa e campanhas de bilheteria das turnês da casa.",
       techs: [
         "Adobe Illustrator",
         "Adobe Photoshop",
         "Figma",
         "Rebranding",
-        "Direção de Arte",
-        "Design Editorial &amp; PDV"
+        "Identidade Visual",
+        "Direção de Arte"
       ],
       figmaUrl: null,
       siteUrl: null,
       gallery: [
-        {"src":"assets/cases/mandala-rebrand-antes-depois.jpg","title":"Rebranding Produtora Mandala • Comparativo antes e depois"},
-        {"src":"assets/cases/mandala-terapia-infernal.jpg","title":"Campanha Terapia Infernal • Key visual de bilheteria"},
-        {"src":"assets/cases/mandala-pipoland-cardapio.jpg","title":"PipoLand • Cardápio completo A4 para ponto de venda"},
-        {"src":"assets/cases/mandala-bairro-legal.jpg","title":"Bairro Legal • Banner impresso 90x120cm"}
+        {"src":"assets/cases/mandala-rebrand-capa.jpg","title":"Apresentação de Rebrand • Capa e reposicionamento estratégico"},
+        {"src":"assets/cases/mandala-rebrand-antes-depois.jpg","title":"Rebranding • Comparativo entre Mandala Entretenimento e Produtora Mandala"},
+        {"src":"assets/cases/mandala-paleta-gradientes.jpg","title":"Manual de Identidade • Paleta de 6 cores e gradientes verde/grafite"},
+        {"src":"assets/cases/mandala-tipografia-usos.jpg","title":"Manual de Identidade • Tipografia oficial Barlow Condensed"},
+        {"src":"assets/cases/mandala-simbolo-mandala.jpg","title":"Manual de Identidade • Conceito radial e simbolismo da mandala"},
+        {"src":"assets/cases/mandala-terapia-infernal.jpg","title":"Divulgação de Espetáculo • Key visual Terapia Infernal (produção Mandala)"}
+      ],
+      period: "2024 – 2025"
+    },
+    {
+      id: "pipoland-brand",
+      category: "trabalho",
+      tag: "Direção de Arte &amp; PDV",
+      num: "09",
+      title: "PipoLand — Sistema Visual, Telões &amp; Materiais de PDV",
+      subtitle: "Como cada peça foi criada e aplicada nos teatros e eventos da Produtora Mandala",
+      summary: "Desenvolvi o sistema completo de comunicação visual da PipoLand — de telões de LED 4x8m e banners de impacto a cardápios com QR Code e caixas de pipoca que divulgam os próximos shows da Mandala.",
+      image: "assets/cases/pipoland-banner-fome.jpg",
+      metrics: [
+        {"val":"Telão 4×8m","label":"Chamadas de impacto pré-show e intervalos"},
+        {"val":"PDV completo","label":"Banners 100×200cm, painéis e cardápios QR"},
+        {"val":"Cross-promo","label":"Caixa de pipoca com QR para shows da Mandala"}
+      ],
+      desafio: "Nos teatros e eventos da Produtora Mandala, a operação de pipocas e lanches PipoLand precisava chamar atenção rapidamente antes das sessões e nos intervalos, agilizar a leitura de preços na fila e ainda converter o público em novos ingressos.",
+      abordagem: "Projetei cada formato com um papel claro na jornada do espectador dentro do Figma e ferramentas gráficas: telões panorâmicos 4x8m para despertar apetite na plateia (combos de pipoca, batata, refri, churros e hot dog), banners verticais de 100x200cm e cartazes A3/A5 como âncora visual no foyer, placas de preço 100x160cm e cardápios frente e verso A4 com QR Code para agilizar o pedido no balcão, além de uma faca de caixa de pipoca personalizada com QR Codes de espetáculos como Gato Galáctico, Gabriel &amp; Shirley e Show do Mussa.",
+      resultado: "Estruturei um ecossistema de ponto de venda alegre, padronizado e fácil de atualizar a cada turnê, transformando até a embalagem de consumo em canal direto de venda de ingressos.",
+      techs: [
+        "Figma",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Direção de Arte",
+        "Design de Embalagem",
+        "PDV &amp; Sinalização"
+      ],
+      figmaUrl: null,
+      siteUrl: null,
+      gallery: [
+        {"src":"assets/cases/pipoland-banner-fome.jpg","title":"Banner A3 • Chamada visual Bateu uma fome aí? para ponto de venda"},
+        {"src":"assets/cases/mandala-pipoland-cardapio.jpg","title":"Cardápio A4 Completo • Tabela ilustrada de pipocas, batatas e combos"},
+        {"src":"assets/cases/pipoland-embalagem-caixa.jpg","title":"Embalagem Promocional • Caixa de pipoca com QR Codes de espetáculos"},
+        {"src":"assets/cases/pipoland-figma-sistema.jpg","title":"Sistema no Figma • Telões 4x8m, banners 100x200cm e painéis de balcão"}
       ],
       period: "2024 – 2025"
     }
@@ -745,20 +783,20 @@ const portfolioProjectsData = {
     {
       id: "neogrid-edtech",
       category: "trabalho",
-      tag: "Instructional Design &amp; LMS",
+      tag: "Training Series &amp; Instructional Design",
       num: "06",
-      title: "Neogrid — Instructional Design &amp; LMS Ecosystem",
-      subtitle: "Leadership Academy, Konviva &amp; Code of Ethics • Corporate learning",
-      summary: "I structured corporate learning tracks, internal program visual identities, and multimedia assets to train teams and clients at Neogrid.",
-      image: "assets/cases/neogrid-cover.jpg",
+      title: "Neogrid — DRP Season (Salto em Vendas Series)",
+      subtitle: "Visual creation, 11 learning modules &amp; 26 video episodes on Konviva LMS",
+      summary: "I built the visual identity and learning assets for the DRP Season inside the Salto em Vendas series, turning Neogrid’s technical and commercial DRP training into a cinema-themed journey on Konviva LMS.",
+      image: "assets/cases/neogrid-drp-cinema-entrega.jpg",
       metrics: [
-        {"val":"7 tracks","label":"Corporate learning programs"},
-        {"val":"10+ videos","label":"DRP Offer training episodes"},
-        {"val":"Konviva LMS","label":"Unified course &amp; banner system"}
+        {"val":"11 modules","label":"Full DRP Season learning track"},
+        {"val":"26 videos","label":"20 Offer + 6 DRP Product episodes"},
+        {"val":"Cinema &amp; LMS","label":"Salto em Vendas visual direction on Konviva"}
       ],
-      desafio: "Neogrid’s internal training initiatives — including the Leadership Academy, Code of Ethics, commercial onboarding, and DRP product launches — needed a cohesive visual language and clearer learning materials across departments.",
-      abordagem: "I designed the Leadership Academy brand identity, created modular course covers and banners for the Konviva LMS, illustrated Code of Ethics assets, built Sales Enablement certificates, and edited product and commercial training video series.",
-      resultado: "I delivered a unified visual ecosystem spanning the LMS platform, slide decks, and video episodes, streamlining commercial onboarding and making corporate training clearer.",
+      desafio: "Neogrid’s DRP training combined dense product mechanics, pricing rules, and sales pitch playbooks. I needed to give the DRP Season a cohesive series rhythm under Salto em Vendas while keeping learning clear across Konviva LMS.",
+      abordagem: "I designed a movie-theater visual metaphor for DRP Product episode covers (Entrega de Valor, Módulos, Funcionalidades, and Encerramento), created the Clube de Vendas graphic, standardized Konviva LMS covers and banners, and supported the 11-module track, quizzes, and Neogrid Blog editorial pieces.",
+      resultado: "I delivered a unified training season spanning 26 video episodes across DRP Offer and DRP Product, modular Konviva LMS covers, and supporting assets that made commercial onboarding clearer and more engaging.",
       techs: [
         "Adobe Illustrator",
         "Adobe Photoshop",
@@ -772,11 +810,11 @@ const portfolioProjectsData = {
       figmaUrl: null,
       siteUrl: null,
       gallery: [
-        {"src":"assets/cases/neogrid-konviva-drp.jpg","title":"Konviva LMS • New DRP course cover"},
-        {"src":"assets/cases/neogrid-konviva-banner.jpg","title":"Konviva LMS • External portal banner 1920x360"},
-        {"src":"assets/cases/neogrid-trilha-onboarding.jpg","title":"Commercial Onboarding Track • Visual identity"},
-        {"src":"assets/cases/neogrid-codigo-etica.jpg","title":"Neogrid Code of Ethics • Corporate visual piece"},
-        {"src":"assets/cases/neogrid-certificado.jpg","title":"Sales Enablement • Official YOU certificate"},
+        {"src":"assets/cases/neogrid-drp-cinema-entrega.jpg","title":"Salto em Vendas Series • Episode 4 — Entrega de Valor illustrated cover"},
+        {"src":"assets/cases/neogrid-drp-cinema-encerramento.jpg","title":"DRP Season • Training Finale illustrated cover"},
+        {"src":"assets/cases/neogrid-drp-clube-vendas.jpg","title":"DRP Product • Clube de Vendas visual graphic"},
+        {"src":"assets/cases/neogrid-konviva-drp.jpg","title":"Konviva LMS • Modular New DRP course cover"},
+        {"src":"assets/cases/neogrid-konviva-banner.jpg","title":"Konviva LMS • External training portal banner"},
         {"src":"assets/cases/neogrid-blog.jpg","title":"DRP Product • Neogrid Blog editorial cover"}
       ],
       period: "2023 – 2024"
@@ -784,20 +822,20 @@ const portfolioProjectsData = {
     {
       id: "clube-vip-ingressos",
       category: "trabalho",
-      tag: "Branding &amp; Web Platform",
+      tag: "Branding &amp; Brand Guidelines",
       num: "07",
-      title: "Clube VIP de Ingressos — Brand Identity &amp; Web Platform",
-      subtitle: "Full brand guidelines, membership cards &amp; interactive web prototype",
-      summary: "I created the complete visual identity, brand book, Gold and Silver membership cards, and live web prototype for Clube VIP de Ingressos.",
+      title: "Clube VIP de Ingressos — Branding &amp; Visual Identity",
+      subtitle: "From concept &amp; discarded iterations to brand guidelines, VIP cards &amp; web prototype",
+      summary: "I built the Clube VIP de Ingressos brand from scratch: from pencil sketches and four discarded logo concepts to the final ticket-shaped mark, full brand manual, Gold and Silver cards, and live web prototype.",
       image: "assets/cases/clube-vip-cover.jpg",
       metrics: [
-        {"val":"50% OFF","label":"Core VIP member value proposition"},
-        {"val":"2 tiers","label":"Official Gold &amp; Silver cards"},
-        {"val":"Web live","label":"Interactive prototype shipped"}
+        {"val":"4 iterations","label":"Discarded concepts before final mark"},
+        {"val":"7 colors","label":"Official palette with strategic roles"},
+        {"val":"Manual + Web","label":"Usage rules, cards &amp; live prototype"}
       ],
-      desafio: "Clube VIP de Ingressos needed a recognizable brand for live shows, comedy, and theater that clearly communicated membership perks and discounted ticketing from first glance.",
-      abordagem: "I designed the ticket-shaped logotype, defined a high-contrast color palette and usage rules in the brand guidelines, created the Gold and Silver digital membership cards, and built the landing page mockup into an interactive web prototype.",
-      resultado: "I delivered a complete brand system ready for print and digital channels alongside a working web prototype with event filtering, a VIP savings simulator, and membership tier comparison.",
+      desafio: "Clube VIP de Ingressos needed a distinctive entertainment brand that balanced nostalgic ticketing cues with a modern membership look to communicate up to 50% ticket savings from first glance.",
+      abordagem: "I documented the full creation process in the brand guidelines: starting from hand sketches, I tested and discarded four directions (3D retro shadow, vintage layered serif, green gear icon, and formal black-and-white) before refining the classic ticket emblem centered on CLUBE VIP. I defined the seven-color strategic palette, correct/incorrect usage rules, real-world mockups, Gold and Silver membership cards, and brought the layout to life as an interactive web prototype.",
+      resultado: "I delivered a comprehensive brand manual ready for print and digital touchpoints with consistent contrast, paired with official membership cards and a live interactive web prototype.",
       techs: [
         "Figma",
         "Adobe Illustrator",
@@ -809,45 +847,83 @@ const portfolioProjectsData = {
       figmaUrl: null,
       siteUrl: "https://clube-vip-de-ingressos.vercel.app/",
       gallery: [
-        {"src":"assets/cases/clube-vip-site-mockup.jpg","title":"Brand Book • Web platform mockup &amp; physical applications"},
+        {"src":"assets/cases/clube-vip-conceito-descartes.jpg","title":"Brand Manual • Pencil sketches, 4 discarded concepts &amp; final ticket mark"},
+        {"src":"assets/cases/clube-vip-palette.jpg","title":"Brand Manual • 7-color strategic palette &amp; usage rules"},
+        {"src":"assets/cases/clube-vip-site-mockup.jpg","title":"Brand Manual • T-shirt, signage &amp; web platform mockups"},
         {"src":"assets/cases/clube-vip-card-gold.jpg","title":"Clube VIP Gold Card • Membership barcode pass"},
-        {"src":"assets/cases/clube-vip-card-silver.jpg","title":"Clube VIP Silver Card • Standard membership pass"},
-        {"src":"assets/cases/clube-vip-palette.jpg","title":"Brand Guidelines • Official palette &amp; usage rules"}
+        {"src":"assets/cases/clube-vip-card-silver.jpg","title":"Clube VIP Silver Card • Standard membership pass"}
       ],
       period: "2024"
     },
     {
       id: "mandala-producoes",
       category: "trabalho",
-      tag: "Rebranding &amp; Campaigns",
+      tag: "Rebranding &amp; Positioning",
       num: "08",
-      title: "Mandala Produções &amp; PipoLand — Rebranding, Campaigns &amp; Retail",
-      subtitle: "New visual identity, live show key visuals &amp; point-of-sale packaging",
-      summary: "I led the Mandala Produções rebranding, designed key visuals for live theater and comedy tours, and created PipoLand’s brand, menus, and packaging.",
+      title: "Produtora Mandala — Rebranding &amp; Brand Positioning",
+      subtitle: "New identity, brand guidelines &amp; live theater show promotions produced in-house",
+      summary: "I led the strategic rebranding from Mandala Entretenimento to Produtora Mandala, structuring the new logo, full brand manual, and promotional show materials for theater and comedy artists produced by the house.",
       image: "assets/cases/mandala-cover.jpg",
       metrics: [
-        {"val":"Rebrand","label":"Modern high-contrast identity system"},
-        {"val":"10+ shows","label":"Theater, comedy &amp; live music campaigns"},
-        {"val":"Full POS","label":"PipoLand menus, banners &amp; packaging"}
+        {"val":"Rebranding","label":"From Mandala Entretenimento to Produtora Mandala"},
+        {"val":"6 colors + grad.","label":"Mature palette, Barlow Condensed &amp; margins"},
+        {"val":"Show Promos","label":"Theater &amp; comedy tours produced by Mandala"}
       ],
-      desafio: "Mandala Produções needed to elevate its brand to convey stronger professionalism in live entertainment while simultaneously shipping multi-format tour campaigns and physical point-of-sale materials for PipoLand.",
-      abordagem: "I redesigned the mandala emblem with clean high-contrast geometry, wrote the full brand guidelines, produced multi-format key visuals for live tours such as Terapia Infernal, and designed PipoLand’s A4 menus, A3 banners, and custom popcorn packaging.",
-      resultado: "I unified the producer’s new visual positioning across digital and print touchpoints, speeding up tour campaign rollouts and standardizing retail presentation.",
+      desafio: "The legacy Mandala Entretenimento identity relied on overly saturated colors suited to informal events. The producer needed a mature, high-contrast positioning to signal professionalism across major live theater tours and corporate events.",
+      abordagem: "I led the repositioning across the rebrand deck and brand guidelines around four pillars: strategic minimalism, a stylized contemporary mandala, bold uppercase typography (Barlow Condensed), and crisp legibility. I defined the six-color palette, green/graphite gradients (50%/50% and 15%/85%), 10px/5cm safety margins, correct/incorrect usage rules, and physical applications. Alongside the rebrand, I created promotional materials for theater and stand-up shows produced by Mandala, such as Terapia Infernal with Rafael Infante.",
+      resultado: "I established a cohesive, upscale visual system across merchandise, signage, and digital touchpoints while supporting ticket-sales campaigns for Mandala’s own live theater roster.",
       techs: [
         "Adobe Illustrator",
         "Adobe Photoshop",
         "Figma",
         "Rebranding",
-        "Art Direction",
-        "Editorial &amp; POS Design"
+        "Brand Identity",
+        "Art Direction"
       ],
       figmaUrl: null,
       siteUrl: null,
       gallery: [
-        {"src":"assets/cases/mandala-rebrand-antes-depois.jpg","title":"Mandala Produções Rebrand • Before &amp; after comparison"},
-        {"src":"assets/cases/mandala-terapia-infernal.jpg","title":"Terapia Infernal Tour • Ticketing key visual"},
-        {"src":"assets/cases/mandala-pipoland-cardapio.jpg","title":"PipoLand • Full A4 point-of-sale menu"},
-        {"src":"assets/cases/mandala-bairro-legal.jpg","title":"Bairro Legal • 90x120cm print banner"}
+        {"src":"assets/cases/mandala-rebrand-capa.jpg","title":"Rebrand Presentation • Cover &amp; strategic repositioning"},
+        {"src":"assets/cases/mandala-rebrand-antes-depois.jpg","title":"Rebranding • Before &amp; after comparison"},
+        {"src":"assets/cases/mandala-paleta-gradientes.jpg","title":"Brand Manual • 6-color palette &amp; green/graphite gradients"},
+        {"src":"assets/cases/mandala-tipografia-usos.jpg","title":"Brand Manual • Official Barlow Condensed typography"},
+        {"src":"assets/cases/mandala-simbolo-mandala.jpg","title":"Brand Manual • Radial mandala concept &amp; symbolism"},
+        {"src":"assets/cases/mandala-terapia-infernal.jpg","title":"Show Promotion • Terapia Infernal key visual (Mandala production)"}
+      ],
+      period: "2024 – 2025"
+    },
+    {
+      id: "pipoland-brand",
+      category: "trabalho",
+      tag: "Art Direction &amp; Retail POS",
+      num: "09",
+      title: "PipoLand — Visual System, LED Screens &amp; POS Assets",
+      subtitle: "How each asset was designed and deployed across live theater venues",
+      summary: "I designed PipoLand’s complete visual communication system — from 4x8m LED screens and high-impact banners to QR Code menus and custom popcorn boxes cross-promoting Mandala’s upcoming shows.",
+      image: "assets/cases/pipoland-banner-fome.jpg",
+      metrics: [
+        {"val":"4×8m LED","label":"High-impact pre-show &amp; intermission screens"},
+        {"val":"Full POS","label":"100×200cm banners, boards &amp; QR menus"},
+        {"val":"Cross-promo","label":"Popcorn box with QR for Mandala shows"}
+      ],
+      desafio: "Inside Produtora Mandala’s theater venues, PipoLand’s snack and popcorn stand needed to spark appetite quickly before curtain and at intermission, speed up counter ordering, and convert snack buyers into ticket buyers.",
+      abordagem: "I designed every format in Figma and print tools with a clear venue role: widescreen 4x8m LED frames (popcorn, fries, soda, churros, and hot dog promos) to draw attention inside the auditorium, 100x200cm vertical banners and A3/A5 posters to anchor foyer traffic, 100x160cm price boards and front/back A4 QR Code menus to simplify counter selection, and a die-cut popcorn box featuring QR codes for upcoming Mandala shows such as Gato Galáctico, Gabriel &amp; Shirley, and Show do Mussa.",
+      resultado: "I delivered a playful, standardized retail system that scales easily across tours and turns every popcorn box into a direct ticketing touchpoint.",
+      techs: [
+        "Figma",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Art Direction",
+        "Packaging Design",
+        "POS &amp; Signage"
+      ],
+      figmaUrl: null,
+      siteUrl: null,
+      gallery: [
+        {"src":"assets/cases/pipoland-banner-fome.jpg","title":"A3 Poster • Bateu uma fome aí? point-of-sale visual hook"},
+        {"src":"assets/cases/mandala-pipoland-cardapio.jpg","title":"Full A4 Menu • Illustrated popcorn, fries &amp; combo price list"},
+        {"src":"assets/cases/pipoland-embalagem-caixa.jpg","title":"Promotional Packaging • Popcorn box with live show QR codes"},
+        {"src":"assets/cases/pipoland-figma-sistema.jpg","title":"Figma System • 4x8m LED screens, 100x200cm banners &amp; counter boards"}
       ],
       period: "2024 – 2025"
     }

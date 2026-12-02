@@ -55,7 +55,7 @@ nlldesign.github.io/
     ├── css/
     │   └── styles.css          # Design tokens, tema dark/light, coverflow, marquee e reduced-motion
     ├── js/
-    │   ├── data.js             # Traduções PT/EN, catálogo de 38 projetos, 10 ferramentas e 48 extras Social Media
+    │   ├── data.js             # Traduções PT/EN, catálogo de 42 projetos, 10 ferramentas e 48 extras Social Media
     │   └── app.js              # Roteador SPA, carrosséis, marquee, lightbox, acessibilidade e GTM
     ├── miro-icon.svg           # Ícone vetorial do Miro (adicionado ao stack de ferramentas)
     ├── framer/                 # Assets originais exportados do Framer (9 ícones + telas + 54 peças)
@@ -103,9 +103,9 @@ nlldesign.github.io/
 
 ---
 
-## 4. Inventário Completo dos 41 Projetos
+## 4. Inventário Completo dos 42 Projetos
 
-### 4.1 Estudos de Caso — Product Design, Branding & UX (8)
+### 4.1 Estudos de Caso — Product Design, Branding & UX (9)
 | # | ID | Projeto (PT) | Período | Categoria |
 | :-: | :--- | :--- | :--- | :--- |
 | 01 | `plano-saude` | Alteração no fluxo de simulação de planos de saúde | 2021 – 2023 | CRO & UX |
@@ -113,9 +113,10 @@ nlldesign.github.io/
 | 03 | `cbanco` | CBanco — Arquitetura & Guia Visual Bancário | 2024 | Fintech App |
 | 04 | `intern` | Intern — Plataforma de Gestão de Times & EX | 2024 | Enterprise UX |
 | 05 | `social-media` | Peças digitais para redes sociais (54 peças) | 2021 – 2023 | Social Media & Marca |
-| 06 | `neogrid-edtech` | Neogrid — Design Instrucional & Ecossistema LMS | 2023 – 2024 | Design Instrucional & LMS |
-| 07 | `clube-vip-ingressos` | Clube VIP de Ingressos — Identidade Visual & Plataforma Web | 2024 | Branding & Plataforma Web |
-| 08 | `mandala-producoes` | Produtora Mandala & PipoLand — Rebranding, Campanhas & PDV | 2024 – 2025 | Rebranding & Campanhas |
+| 06 | `neogrid-edtech` | Neogrid — Temporada DRP (Série Salto em Vendas) | 2023 – 2024 | Série de Treinamento & Design Instrucional |
+| 07 | `clube-vip-ingressos` | Clube VIP de Ingressos — Branding & Identidade Visual | 2024 | Branding & Manual de Marca |
+| 08 | `mandala-producoes` | Produtora Mandala — Rebranding & Posicionamento | 2024 – 2025 | Rebranding & Posicionamento |
+| 09 | `pipoland-brand` | PipoLand — Sistema Visual, Telões & Materiais de PDV | 2024 – 2025 | Direção de Arte & PDV |
 
 ### 4.2 AI Lab — Aplicações Web Publicadas (9)
 | # | ID | Aplicação | Status | Período |
