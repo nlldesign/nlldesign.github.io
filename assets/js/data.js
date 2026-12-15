@@ -150,7 +150,7 @@ const siteTranslations = {
     footerBioLine: "Sou UX &amp; Product Designer em São Paulo, Brasil • Disponível globalmente para projetos, consultoria e posições remotas ou híbridas.",
     footerNavHeading: "Navegação",
     footerContactHeading: "Contato direto",
-    footerCopyright: "© 2026 · Lucas Nellucci • UX &amp; Product Design",
+    footerCopyright: "© 2026 · NLL Design • São Paulo, Brasil",
     footerBackToTop: "Voltar ao topo ↑",
     pageTitles: {
       home: "Início · Lucas Nellucci",
@@ -254,7 +254,7 @@ const siteTranslations = {
     footerBioLine: "I’m a UX &amp; Product Designer based in São Paulo, Brazil • Available worldwide for projects, advisory, and remote/hybrid roles.",
     footerNavHeading: "Navigation",
     footerContactHeading: "Direct contact",
-    footerCopyright: "© 2026 · Lucas Nellucci • UX &amp; Product Design",
+    footerCopyright: "© 2026 · NLL Design • São Paulo, Brasil",
     footerBackToTop: "Back to top ↑",
     pageTitles: {
       home: "Home · Lucas Nellucci",
